@@ -1,0 +1,22 @@
+[project]
+name = "day02"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Erling Nupen", email = "nupen.erling@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "duckdb>=2.0.1",
+    "marimo>=0.26.0",
+    "pandas>=3.1.2",
+    "pyarrow>=26.0.1",
+]
+
+[project.scripts]
+day02 = "day02:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"

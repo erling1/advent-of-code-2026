@@ -40,6 +40,16 @@ When fetching a puzzle, write `dayNN/partN/puzzle.md` as a short summary the use
 - Do not hint at how to solve it.
 - Save the example input to `dayNN/partN/example.txt`.
 
+## Excalidraw drawings (applies to every puzzle part)
+
+Every puzzle part also gets a slide in one Excalidraw+ presentation, the scene **Advent of Code 2026**: https://app.excalidraw.com/s/30je1wOlVQw/4YoLnZR8BiQ (scene id `4YoLnZR8BiQ`, collection Main).
+
+- When you fetch a puzzle part, add one slide for it at the end of the deck, named `Day N · Part P: <title>`, so the slides stay in day and part order.
+- The slide holds a drawing of the task plus a short explanation: the title, a one-line task, a drawing of the example (grid, track, rows of colour cells, bars, and so on), a rules box and the example answer.
+- Keep the look of the existing slides: 854 × 480, title in Lilita One, colour letters drawn in their own colour.
+- Same rule as the summaries: show the task and the example, never a hint at how to solve it.
+- Keep the link above and in `README.md` up to date if the scene ever moves.
+
 ## Puzzle input
 
 - Each day's input goes in `dayNN/input.txt`, shared by both parts. It is git-ignored: AoC asks that inputs are not published.
